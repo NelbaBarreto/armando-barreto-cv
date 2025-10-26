@@ -41,11 +41,11 @@ const Footer = () => {
             <p className="text-gray-500 text-xs mt-2">
               <a 
                 target="_blank" 
-                href="https://icons8.com/icon/121371/cat" 
+                href="https://icons8.com/icon/111522/planet" 
                 rel="noreferrer"
                 className="hover:text-gray-400 transition-colors duration-300"
               >
-                Cat
+                Planet
               </a> icon by <a 
                 target="_blank" 
                 href="https://icons8.com" 
